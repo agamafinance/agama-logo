@@ -24,6 +24,17 @@ Names follow `agama-<form>-<variant>.svg`, where the form is one of:
 | [`agama-lockup-black.svg`](agama-lockup-black.svg) | All black | 500 × 112 | Monochrome print, documents, partner one-pagers. |
 | [`agama-lockup-beige.svg`](agama-lockup-beige.svg) | All beige | 500 × 112 | Dark and green backgrounds. |
 
+#### Compact lockup — for small sizes
+
+Same symbol and wordmark, but the wordmark's capitals are as tall as the symbol (instead of 1.2× in the
+lockups above), with a tighter gap. At header or nav-bar sizes the symbol stays readable next to the word.
+
+| File | What it is | Size | Use it for |
+|---|---|---|---|
+| [`agama-lockup-compact-green.svg`](agama-lockup-compact-green.svg) | Green symbol + green wordmark | 412 × 112 | Website header and footer, nav bars, light or beige backgrounds. |
+| [`agama-lockup-compact-black.svg`](agama-lockup-compact-black.svg) | All black | 412 × 112 | Small monochrome uses. |
+| [`agama-lockup-compact-beige.svg`](agama-lockup-compact-beige.svg) | All beige | 412 × 112 | Small sizes on dark and green backgrounds. |
+
 ### Icon — symbol on a solid container
 
 | File | What it is | Size | Use it for |
